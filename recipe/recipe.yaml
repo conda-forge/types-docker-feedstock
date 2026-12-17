@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: types-docker
-  version: "7.2.0.20261216"
+  version: "7.2.0.20261217"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/f7/5d/b7c10b1d20462f2f39e4ab553a59fa63018d80a37a2558b273d5d8e7f277/types_docker-${{ version }}.tar.gz
-  sha256: ad494174cf2b30aca077518b362cb4c5c350e7b80a566b6887b4a2e1e940793d
+  url: https://files.pythonhosted.org/packages/7f/01/8d4db9c8f6fba21ff1d57d335ba6861b55627e2bf4d6489ec65d78604e32/types_docker-${{ version }}.tar.gz
+  sha256: 6ab6a24d9530a3eb79c68ad78c2b7c3898ef416a8796c7d44fc8110648f577c4
 
 build:
   number: 0
